@@ -15,4 +15,4 @@
 Qualquer dúvida entre em contato
 <a href="mailto:enzo.bueno.ramos@escola.pr.gov.br" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"/></a>
 
-![](https://tenor.com/pt-BR/view/ellie-tlou2-gif-22519855)
+![](https://media1.tenor.com/m/9ZmRmZL_h1EAAAAd/ellie-tlou2.gif)
